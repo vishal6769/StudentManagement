@@ -1,0 +1,5 @@
+WebContent/WEB-INF/classes/
+WebContent/WEB-INF/lib/mysql-connector-*.jar
+*.class
+*.log
+.DS_Store
